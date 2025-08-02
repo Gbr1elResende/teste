@@ -17,6 +17,7 @@ Ferramenta para facilitar a configuração de ambientes de desenvolvimento de fo
 
 ---
 
+<<<<<<< HEAD
 ## 📦 Funcionalidades previstas para a Primeira Entrega:
 
 - [ ] RF01 – O sistema deve permitir a seleção de tecnologias desejadas para o ambiente.
@@ -36,6 +37,8 @@ Ferramenta para facilitar a configuração de ambientes de desenvolvimento de fo
 
 ---
 
+=======
+>>>>>>> 3e38d09c98d50224d07e2d852d932b47445451ee
 ## 📦 Funcionalidades previstas para a Segunda Entrega:
 
 - [ ] RF07 – Exportação de ambiente configurado em arquivo compactado.  
@@ -54,3 +57,7 @@ Ferramenta para facilitar a configuração de ambientes de desenvolvimento de fo
 ✅ Conforme forem implementadas e testadas, as funcionalidades devem ser marcadas como concluídas, substituindo `[ ]` por `[x]`.
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> 3e38d09c98d50224d07e2d852d932b47445451ee
